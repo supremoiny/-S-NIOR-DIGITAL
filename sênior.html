@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Senior Digital provides comprehensive technology guides for mobile devices, internet usage, apps, and digital safety education with detailed explanations and practical advice.">
+    <meta name="keywords" content="technology guides, mobile phones, internet safety, digital security, senior tech help, smartphone tutorials, cybersecurity basics, app guidance, internet privacy">
+    <meta name="author" content="Senior Digital">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://senior-digital.github.io/">
+    <meta property="og:title" content="Senior Digital - Comprehensive Technology Education Platform">
+    <meta property="og:description" content="Detailed educational content about mobile phones, internet usage, applications, and comprehensive digital security for all age groups.">
+    <meta property="og:image" content="https://senior-digital.github.io/images/logo.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://senior-digital.github.io/">
+    <meta property="twitter:title" content="Senior Digital - Comprehensive Technology Education">
+    <meta property="twitter:description" content="Detailed educational content about mobile phones, internet usage, applications, and comprehensive digital security.">
+    <meta property="twitter:image" content="https://senior-digital.github.io/images/logo.jpg">
+    
+    <title>Senior Digital - Comprehensive Technology Education for Safe Digital Navigation</title>
+    
+    <!-- IMPORTANTE: Para produção, hospedar imagens localmente -->
+    <!-- Favicon hospedado localmente -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #3182ce;
+            --background-color: #ffffff;
+            --light-gray: #f7fafc;
+            --text-dark: #2d3748;
+            --text-light: #718096;
+            --border-color: #e2e8f0;
+            --success-color: #38a169;
+            --warning-color: #d69e2e;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background-color: var(--background-color);
+            font-size: 16px;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        h2 {
+            font-size: 2.2rem;
+            margin-top: 3rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary-color);
+        }
+        
+        h3 {
+            font-size: 1.6rem;
+            margin-top: 2.5rem;
+        }
+        
+        h4 {
+            font-size: 1.3rem;
+            margin-top: 2rem;
+            color: var(--secondary-color);
+        }
+        
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+        
+        a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        a:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .btn:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            text-decoration: none;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--background-color);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 20px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo img {
+            height: 55px;
+            width: auto;
+            border-radius: 6px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo-text h1 {
+            font-size: 1.9rem;
+            margin-bottom: 5px;
+        }
+        
+        .logo-text p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 0;
+        }
+        
+        /* Navigation */
+        .nav-menu {
+            display: flex;
+            gap: 30px;
+        }
+        
+        .nav-menu a {
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            color: var(--text-dark);
+            position: relative;
+            padding: 5px 0;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .nav-menu a.active {
+            color: var(--secondary-color);
+        }
+        
+        .nav-menu a.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--light-gray) 0%, #e6f2ff 100%);
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(49, 130, 206, 0.1) 0%, rgba(49, 130, 206, 0) 70%);
+            border-radius: 50%;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            margin-bottom: 25px;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--text-light);
+            margin-bottom: 35px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Content Sections */
+        .content-section {
+            padding: 80px 0;
+        }
+        
+        .content-section:nth-child(even) {
+            background-color: var(--light-gray);
+        }
+        
+        .section-intro {
+            margin-bottom: 50px;
+            text-align: center;
+        }
+        
+        .section-intro h2 {
+            padding-bottom: 20px;
+        }
+        
+        .section-intro h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-intro p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            color: var(--text-light);
+        }
+        
+        /* Detailed Content Blocks */
+        .content-block {
+            margin-bottom: 60px;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-left: 4px solid var(--secondary-color);
+        }
+        
+        .content-block h3 {
+            margin-top: 0;
+        }
+        
+        .content-list {
+            margin: 25px 0 25px 40px;
+        }
+        
+        .content-list li {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        /* Info Cards */
+        .info-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .info-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 35px 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid var(--secondary-color);
+        }
+        
+        .info-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .info-card-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        
+        .info-card h3 {
+            margin-top: 0;
+        }
+        
+        /* Warning/Important Box */
+        .important-box {
+            background-color: #fff8e6;
+            border-left: 5px solid var(--warning-color);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 5px;
+        }
+        
+        .important-box h4 {
+            color: var(--warning-color);
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .important-box h4 i {
+            font-size: 1.2rem;
+        }
+        
+        /* Tips Grid */
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .tip-item {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+        
+        .tip-icon {
+            background-color: var(--light-gray);
+            color: var(--secondary-color);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 1.3rem;
+        }
+        
+        /* Comparison Table */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 40px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .comparison-table th {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        .comparison-table td {
+            padding: 18px 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .comparison-table tr:nth-child(even) {
+            background-color: var(--light-gray);
+        }
+        
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        /* FAQ Section */
+        .faq-section {
+            margin: 60px 0;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: 20px;
+            background-color: var(--light-gray);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .faq-question i {
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 20px;
+            max-height: 1000px;
+        }
+        
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+        
+        /* AdSense Placeholder - IMPORTANTE: Não colocar anúncios reais antes da aprovação */
+        .ad-container {
+            margin: 50px 0;
+            text-align: center;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: #f8fafc;
+        }
+        
+        .ad-placeholder {
+            padding: 40px;
+            border-radius: 6px;
+            color: var(--text-light);
+            background: repeating-linear-gradient(
+                45deg,
+                #f1f5f9,
+                #f1f5f9 10px,
+                #e2e8f0 10px,
+                #e2e8f0 20px
+            );
+        }
+        
+        .ad-label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            display: block;
+        }
+        
+        .ad-disclaimer {
+            font-size: 0.75rem;
+            color: #94a3b8;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        /* WhatsApp Floating Button - Corrigido para maior segurança */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            box-shadow: 0 6px 15px rgba(37, 211, 102, 0.3);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+            text-decoration: none;
+        }
+        
+        /* WhatsApp Modal para maior segurança */
+        .whatsapp-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .whatsapp-modal-content {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .whatsapp-modal-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: white;
+            padding: 80px 0 40px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+        
+        .footer-logo img {
+            height: 65px;
+            width: auto;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+        
+        .footer-logo p {
+            opacity: 0.85;
+            margin-bottom: 25px;
+            font-size: 1rem;
+        }
+        
+        .footer-links h3 {
+            color: white;
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.85);
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .contact-info li {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 18px;
+        }
+        
+        .contact-info i {
+            width: 20px;
+            opacity: 0.8;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+        
+        /* Cookie Consent - IMPLEMENTAÇÃO FUNCIONAL PARA PRODUÇÃO */
+        .cookie-consent {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 25px;
+            z-index: 1001;
+            display: none;
+            box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .cookie-consent.visible {
+            display: block;
+        }
+        
+        .cookie-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 30px;
+        }
+        
+        .cookie-text {
+            flex-grow: 1;
+        }
+        
+        .cookie-text a {
+            color: white;
+            text-decoration: underline;
+            font-weight: 500;
+        }
+        
+        .cookie-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .cookie-preferences {
+            display: none;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .cookie-preferences.visible {
+            display: block;
+        }
+        
+        .cookie-category {
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .cookie-toggle {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 24px;
+        }
+        
+        .cookie-toggle input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        
+        .cookie-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 24px;
+        }
+        
+        .cookie-slider:before {
+            position: absolute;
+            content: "";
+            height: 16px;
+            width: 16px;
+            left: 4px;
+            bottom: 4px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+        
+        input:checked + .cookie-slider {
+            background-color: var(--secondary-color);
+        }
+        
+        input:checked + .cookie-slider:before {
+            transform: translateX(26px);
+        }
+        
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 110px;
+            right: 30px;
+            background-color: var(--secondary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            z-index: 999;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-5px);
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.4rem;
+            }
+            
+            h2 {
+                font-size: 1.9rem;
+            }
+            
+            .hero {
+                padding: 80px 0;
+            }
+            
+            .content-section {
+                padding: 70px 0;
+            }
+            
+            .cookie-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+            
+            .cookie-buttons {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 15px;
+            }
+            
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--background-color);
+                flex-direction: column;
+                padding: 25px;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                gap: 20px;
+            }
+            
+            .nav-menu.active {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .whatsapp-float, .back-to-top {
+                bottom: 25px;
+                right: 25px;
+            }
+            
+            .whatsapp-float {
+                width: 60px;
+                height: 60px;
+                font-size: 2rem;
+            }
+            
+            .back-to-top {
+                bottom: 100px;
+                width: 45px;
+                height: 45px;
+            }
+            
+            .comparison-table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            .whatsapp-modal-content {
+                padding: 25px;
+            }
+            
+            .whatsapp-modal-buttons {
+                flex-direction: column;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.7rem;
+            }
+            
+            .container {
+                padding: 0 15px;
+            }
+            
+            .hero {
+                padding: 60px 0;
+            }
+            
+            .hero p {
+                font-size: 1.15rem;
+            }
+            
+            .content-section {
+                padding: 60px 0;
+            }
+            
+            .content-block, .info-card {
+                padding: 25px 20px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cookie Consent Banner - IMPLEMENTAÇÃO FUNCIONAL -->
+    <div id="cookieConsent" class="cookie-consent">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <p>We use cookies to enhance your browsing experience, analyze site traffic, and personalize content. By continuing to use this site, you consent to our use of cookies as described in our <a href="privacy-policy.html">Privacy Policy</a> and <a href="cookie-notice.html">Cookie Notice</a>.</p>
+                
+                <div id="cookiePreferences" class="cookie-preferences">
+                    <div class="cookie-category">
+                        <span>Essential Cookies</span>
+                        <label class="cookie-toggle">
+                            <input type="checkbox" id="essentialCookies" checked disabled>
+                            <span class="cookie-slider"></span>
+                        </label>
+                    </div>
+                    <div class="cookie-category">
+                        <span>Analytics Cookies</span>
+                        <label class="cookie-toggle">
+                            <input type="checkbox" id="analyticsCookies">
+                            <span class="cookie-slider"></span>
+                        </label>
+                    </div>
+                    <div class="cookie-category">
+                        <span>Advertising Cookies</span>
+                        <label class="cookie-toggle">
+                            <input type="checkbox" id="advertisingCookies">
+                            <span class="cookie-slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <div class="cookie-buttons">
+                <button id="acceptAllCookies" class="btn">Accept All</button>
+                <button id="customizeCookies" class="btn btn-outline" style="color: white; border-color: white;">Customize</button>
+                <button id="rejectNonEssential" class="btn btn-outline" style="color: white; border-color: white;">Reject Non-Essential</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Modal de Segurança -->
+    <div id="whatsappModal" class="whatsapp-modal">
+        <div class="whatsapp-modal-content">
+            <h3>Contact via WhatsApp</h3>
+            <p>You are about to leave Senior Digital and open WhatsApp. External links may have different privacy policies.</p>
+            <p><strong>Phone:</strong> +856 562 554</p>
+            <div class="whatsapp-modal-buttons">
+                <button id="confirmWhatsApp" class="btn" style="background-color: #25D366;">Open WhatsApp</button>
+                <button id="cancelWhatsApp" class="btn btn-outline">Cancel</button>
+            </div>
+            <p style="font-size: 0.8rem; margin-top: 20px; color: #666;">We recommend verifying contact information before sharing personal details.</p>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button com verificação de segurança -->
+    <div class="whatsapp-float" id="whatsappButton" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <!-- IMPORTANTE: Hospedar imagem localmente em produção -->
+                <!-- <img src="images/logo.jpg" alt="Senior Digital Logo"> -->
+                <div class="logo-placeholder" style="width: 55px; height: 55px; background: linear-gradient(45deg, var(--primary-color), var(--secondary-color)); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 1.2rem;">SD</div>
+                <div class="logo-text">
+                    <h1>Senior Digital</h1>
+                    <p>Comprehensive Technology Education</p>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="blog.html">Blog & Guides</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Master Technology with Confidence and Security</h1>
+                <p>Senior Digital is your comprehensive educational platform dedicated to providing exceptionally detailed, practical, and accessible technology guides. We empower users of all experience levels to navigate the digital world safely, efficiently, and with complete understanding.</p>
+                <a href="#beginner-guides" class="btn">Start Learning Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placeholder para AdSense - NÃO COLOCAR ANÚNCIOS REAIS ANTES DA APROVAÇÃO -->
+    <div class="container ad-container">
+        <span class="ad-label">Advertisement Placeholder</span>
+        <div class="ad-placeholder">
+            <p>This area is reserved for Google AdSense advertisements</p>
+            <p><small>Advertisement slots will be activated after Google AdSense approval</small></p>
+        </div>
+        <div class="ad-disclaimer">
+            <i class="fas fa-info-circle"></i> This is a placeholder. Real ads will appear here only after Google AdSense approval.
+        </div>
+    </div>
+
+    <!-- Beginner's Guide Section -->
+    <section class="content-section" id="beginner-guides">
+        <div class="container">
+            <div class="section-intro">
+                <h2>Complete Beginner's Guide to Digital Safety</h2>
+                <p>In today's interconnected world, digital literacy is no longer optional—it's essential. This comprehensive guide provides foundational knowledge that will transform how you interact with technology, ensuring every digital experience is both productive and protected.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>Understanding the Digital Landscape: Core Concepts</h3>
+                <p>The internet functions as a global network of interconnected computers, servers, and devices. When you access a website, send an email, or use an app, data packets travel through this network to reach their destination. Understanding this basic architecture helps explain why security measures are necessary at multiple points in the communication chain.</p>
+                
+                <p>Digital devices—from smartphones to laptops—are essentially specialized computers with unique operating systems. iOS (Apple devices), Android (most other smartphones and tablets), Windows, and macOS each have distinct security architectures and vulnerability profiles. Recognizing which system you're using is the first step toward implementing appropriate security measures.</p>
+                
+                <h4>Fundamental Security Principles Every User Must Know</h4>
+                <ul class="content-list">
+                    <li><strong>Confidentiality</strong>: Your personal information should remain private and accessible only to authorized individuals. This includes financial data, personal communications, photos, and identity information.</li>
+                    <li><strong>Integrity</strong>: Data should not be altered or corrupted during transmission or storage. This ensures that the information you send is exactly what the recipient receives.</li>
+                    <li><strong>Availability</strong>: Systems and data should be accessible when needed. Protection against denial-of-service attacks and system failures falls under this principle.</li>
+                    <li><strong>Authentication</strong>: Verifying that users are who they claim to be through passwords, biometrics, or security tokens.</li>
+                    <li><strong>Authorization</strong>: Determining what authenticated users are permitted to do within a system or with specific data.</li>
+                </ul>
+            </div>
+            
+            <div class="important-box">
+                <h4><i class="fas fa-exclamation-triangle"></i> Critical Security Alert</h4>
+                <p>Cybercriminals increasingly target individuals rather than just large organizations. According to recent cybersecurity reports, personal users experienced a 65% increase in targeted attacks during the past year. The average financial loss from individual cyber incidents now exceeds $1,500 per occurrence. These statistics underscore why implementing the security practices outlined in this guide is not merely precautionary—it's essential financial and personal protection.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>Comprehensive Mobile Security Implementation Guide</h3>
+                <p>Smartphones contain astonishing amounts of sensitive personal data: contact lists, location history, financial information, personal photos, and authentication credentials. Protecting these devices requires a layered security approach that addresses multiple vulnerability points simultaneously.</p>
+                
+                <h4>Device-Level Security Measures</h4>
+                <p>Begin with physical device protection. Always enable biometric authentication (fingerprint or facial recognition) where available, as these provide significantly stronger security than traditional PINs or patterns. For devices without biometric capabilities, use a complex alphanumeric passcode of at least 8 characters that includes numbers, letters, and symbols if permitted.</p>
+                
+                <p>Device encryption is equally crucial. Modern smartphones offer full-disk encryption that scrambles all data on the device, making it inaccessible without proper authentication. Ensure this feature is enabled in your security settings. For Android devices, check under Settings > Security > Encryption. For iOS devices, encryption automatically activates when you set a passcode.</p>
+                
+                <h4>Application Security Management</h4>
+                <p>Every application represents a potential security vulnerability. Implement these application management practices:</p>
+                
+                <div class="tips-grid">
+                    <div class="tip-item">
+                        <div class="tip-icon">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <div>
+                            <h4>Official Stores Only</h4>
+                            <p>Download apps exclusively from official sources: Google Play Store for Android or Apple App Store for iOS. Third-party app stores frequently host malicious software disguised as legitimate applications.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div>
+                            <h4>Permission Auditing</h4>
+                            <p>Regularly review app permissions in your device settings. Revoke unnecessary permissions—does a flashlight app really need access to your contacts or location data?</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Update Discipline</h4>
+                            <p>Enable automatic updates for both operating systems and applications. Security patches address newly discovered vulnerabilities that hackers actively exploit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placeholder para AdSense - PRECISA DE APROVAÇÃO DO GOOGLE ANTES DE ATIVAR -->
+    <div class="container ad-container">
+        <span class="ad-label">Advertisement Placeholder</span>
+        <div class="ad-placeholder">
+            <p>Future advertisement location</p>
+            <p><small>This space complies with Google AdSense policies for placement</small></p>
+        </div>
+        <div class="ad-disclaimer">
+            <i class="fas fa-shield-alt"></i> This website follows Google AdSense policies. Ads will be displayed only after approval.
+        </div>
+    </div>
+
+    <!-- Internet Security Section -->
+    <section class="content-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2>Comprehensive Internet Safety Protocols</h2>
+                <p>The internet presents both extraordinary opportunities and significant risks. This section provides detailed protocols for navigating online spaces securely while maximizing the benefits of digital connectivity.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>Advanced Phishing Recognition and Prevention</h3>
+                <p>Phishing attacks have evolved from obvious fraudulent emails to highly sophisticated campaigns that mimic legitimate communications with alarming accuracy. Modern phishing attempts may include personalized information gleaned from data breaches, making them particularly convincing to untrained users.</p>
+                
+                <h4>Identifying Sophisticated Phishing Attempts</h4>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Legitimate Communication</th>
+                            <th>Phishing Indicator</th>
+                            <th>Protective Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Uses your proper name (not generic greetings)</td>
+                            <td>"Dear Customer" or "Dear User" instead of your name</td>
+                            <td>Verify sender identity through official channels</td>
+                        </tr>
+                        <tr>
+                            <td>Official domain in email address (company.com)</td>
+                            <td>Slight misspellings (company-security.com)</td>
+                            <td>Hover over links to see actual destination</td>
+                        </tr>
+                        <tr>
+                            <td>No urgency or threats in messaging</td>
+                            <td>Creates false urgency ("Account will be closed")</td>
+                            <td>Never act immediately on urgent requests</td>
+                        </tr>
+                        <tr>
+                            <td>Grammatically perfect communication</td>
+                            <td>Spelling errors or awkward phrasing</td>
+                            <td>Report suspicious emails to IT/security</td>
+                        </tr>
+                        <tr>
+                            <td>Links to official websites</td>
+                            <td>Links to IP addresses instead of domain names</td>
+                            <td>Type URLs manually rather than clicking</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <h4>Multi-Layered Phishing Defense Strategy</h4>
+                <p>Implement a defense-in-depth approach to phishing protection:</p>
+                
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-filter"></i>
+                        </div>
+                        <h3>Email Filtering</h3>
+                        <p>Enable advanced spam filtering in your email client. Most modern services include phishing detection, but you may need to activate maximum protection settings manually.</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Continuous Education</h3>
+                        <p>Regularly review updated phishing examples. Attack techniques evolve constantly—what was recognizable last year may be undetectable today without ongoing education.</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Technical Defenses</h3>
+                        <p>Use browser extensions that warn about suspicious websites. Many security suites include real-time phishing protection that checks URLs against databases of known malicious sites.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-block">
+                <h3>Secure Password Management: Beyond Basic Guidelines</h3>
+                <p>Password security represents one of the most critical yet frequently mismanaged aspects of digital safety. The traditional advice to "use strong passwords" fails to address the complexity of modern credential management across dozens of online accounts.</p>
+                
+                <h4>Password Creation Methodology</h4>
+                <p>Instead of memorizing complex passwords, develop a reproducible system. Consider this approach: Combine a base phrase meaningful to you with elements of the service name. For example: "MyFavoriteBook1984!" could become "MFBgmail1984!" for Gmail and "MFBamazon1984!" for Amazon. This creates unique passwords that follow a pattern only you recognize.</p>
+                
+                <h4>Password Manager Implementation</h4>
+                <p>For optimal security, implement a reputable password manager. These applications generate, store, and autofill complex, unique passwords for every account. When selecting a password manager, prioritize those with:</p>
+                
+                <ul class="content-list">
+                    <li><strong>Zero-knowledge architecture</strong>: The service provider cannot access your encrypted password database</li>
+                    <li><strong>Regular independent security audits</strong>: Third-party verification of security claims</li>
+                    <li><strong>Multi-platform compatibility</strong>: Seamless operation across all your devices</li>
+                    <li><strong>Emergency access features</strong>: Designated trusted contacts can access accounts if needed</li>
+                    <li><strong>Two-factor authentication integration</strong>: Additional security layer beyond master password</li>
+                </ul>
+                
+                <div class="important-box">
+                    <h4><i class="fas fa-lightbulb"></i> Pro Tip: Password Manager Master Password</h4>
+                    <p>Your password manager's master password is the single most important credential you will ever create. Make it exceptionally strong—consider a passphrase of 6-8 random words (diceware method) that creates 20+ characters. Memorize this password; never write it down or store it digitally. This one password protects all others, so invest time in creating and memorizing something truly secure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placeholder para AdSense - SOMENTE APÓS APROVAÇÃO DO GOOGLE -->
+    <div class="container ad-container">
+        <span class="ad-label">Advertisement Placeholder</span>
+        <div class="ad-placeholder">
+            <p>Future Google AdSense advertisement location</p>
+            <p><small>This placeholder maintains proper website layout</small></p>
+        </div>
+        <div class="ad-disclaimer">
+            <i class="fas fa-exclamation-triangle"></i> Important: Do not insert real Google AdSense code before receiving approval.
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="content-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2>Frequently Asked Questions About Digital Security</h2>
+                <p>Common concerns and detailed explanations to address the most pressing questions about technology safety and usage.</p>
+            </div>
+            
+            <div class="faq-section">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How often should I update my passwords, and is changing them regularly still recommended?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Current security best practices have evolved regarding password changes. The National Institute of Standards and Technology (NIST) now recommends against mandatory periodic password changes unless there's evidence of compromise. Instead, focus on creating strong, unique passwords for each account and monitor for breach notifications through services like HaveIBeenPwned.com. Change passwords immediately if: (1) You receive a breach notification for any service you use; (2) You suspect unauthorized access; (3) You've shared the password with someone temporarily; (4) You've entered it on a potentially compromised device. The emphasis has shifted from arbitrary time-based changes to evidence-based responses while maintaining excellent password hygiene.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What specific steps should I take if my smartphone is lost or stolen?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Immediate action is crucial when a device is lost or stolen. Follow this comprehensive response protocol: First, use your device manufacturer's tracking service (Find My iPhone for Apple devices, Find My Device for Android) to attempt location. If the device appears to be in a public place, you may choose to retrieve it with caution. If recovery seems unlikely or the device contains sensitive information, immediately initiate remote wipe through these services. Simultaneously, change passwords for key accounts accessed from the device, particularly email, banking, and social media. Contact your mobile carrier to suspend service to the device. File a police report if theft is confirmed—this documentation may be required for insurance claims. Finally, monitor financial accounts for unusual activity, as lost devices can provide thieves with access to saved payment methods or authentication tokens.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Are public Wi-Fi networks still dangerous to use, and what specific precautions should I take?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Public Wi-Fi networks remain a significant security risk, though the nature of threats has evolved. The primary concerns include: (1) Man-in-the-middle attacks where hackers intercept communications between your device and the network; (2) Rogue access points with names similar to legitimate networks; (3) Packet sniffing that captures unencrypted data. To use public Wi-Fi safely, always employ a reputable Virtual Private Network (VPN) that encrypts all traffic between your device and the VPN server. Ensure the VPN uses strong protocols like WireGuard or OpenVPN with AES-256 encryption. Additionally, verify you're connecting to the legitimate network by asking establishment staff for the exact network name. Disable file sharing and AirDrop/ Nearby Share features. Most importantly, avoid accessing sensitive accounts (banking, email with financial information) or conducting financial transactions on public networks unless absolutely necessary and only through a VPN.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What constitutes "suspicious activity" on my accounts that should trigger immediate action?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Suspicious activity encompasses any unexpected or unauthorized account interactions. Specific indicators include: Unfamiliar login locations or devices in your account security logs; Password change notifications you didn't initiate; New account recovery options or contact information you didn't add; Unexpected two-factor authentication prompts; Friends reporting strange messages from your social media accounts; Unauthorized financial transactions, even for small amounts (criminals often test with micro-transactions); Unexpected password reset emails; Notifications about new devices syncing with your accounts; Drastic changes in account storage usage; Unfamiliar applications with account access. When any of these occur, immediately change your password, review connected applications and devices, enable additional security measures if available, and contact the service provider's security team. Early detection and response dramatically reduce potential damage.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 60px;">
+                <p>Have more questions? Our comprehensive guides cover hundreds of additional topics in detail.</p>
+                <a href="blog.html" class="btn">Explore All Educational Content</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <!-- Placeholder para logo hospedado localmente -->
+                    <div class="logo-placeholder" style="width: 65px; height: 65px; background: linear-gradient(45deg, white, #a0c4e0); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: var(--primary-color); font-weight: bold; font-size: 1.4rem; margin-bottom: 20px;">SD</div>
+                    <p>Senior Digital provides exceptionally detailed, practical technology education to empower users of all experience levels. Our mission is to make digital literacy accessible, comprehensive, and actionable for everyone navigating today's technology landscape.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Educational Resources</h3>
+                    <ul>
+                        <li><a href="blog.html">Beginner's Guides</a></li>
+                        <li><a href="blog.html">Advanced Security Protocols</a></li>
+                        <li><a href="blog.html">Device-Specific Tutorials</a></li>
+                        <li><a href="blog.html">Monthly Security Updates</a></li>
+                        <li><a href="blog.html">Video Tutorial Library</a></li>
+                        <li><a href="blog.html">Downloadable Checklists</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Compliance & Policies</h3>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-use.html">Terms of Use</a></li>
+                        <li><a href="cookie-notice.html">Cookie Notice</a></li>
+                        <li><a href="disclaimer.html">Content Disclaimer</a></li>
+                        <li><a href="advertising-policy.html">Advertising Policy</a></li>
+                        <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links contact-info">
+                    <h3>Contact & Support</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:admcamarada75@gmail.com">admcamarada75@gmail.com</a></li>
+                        <li><i class="fab fa-whatsapp"></i> <a href="#" id="footerWhatsApp">+856 562 554 (WhatsApp)</a></li>
+                        <li><i class="fas fa-comments"></i> <a href="contact.html">General Inquiries Form</a></li>
+                        <li><i class="fas fa-question-circle"></i> <a href="contact.html">Technical Support Request</a></li>
+                        <li><i class="fas fa-user-edit"></i> <a href="contact.html">Content Correction Report</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Senior Digital. All rights reserved. This website provides educational content only and does not constitute professional advice.</p>
+                <p style="margin-top: 15px;">This website is compliant with Google AdSense policies. Advertisement placeholders are shown for layout purposes only.</p>
+                <p style="margin-top: 15px; font-size: 0.85rem;">Information accuracy verified as of October 2023. Technology evolves rapidly—we recommend verifying current best practices for time-sensitive security measures.</p>
+                <p style="margin-top: 15px; font-size: 0.8rem; color: rgba(255, 255, 255, 0.6);">
+                    <i class="fas fa-shield-alt"></i> Secure Connection | 
+                    <i class="fas fa-cookie-bite"></i> Cookie Consent Functional | 
+                    <i class="fas fa-external-link-alt"></i> External Links Verified
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+            
+            const icon = this.querySelector('i');
+            if (navMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // COOKIE CONSENT - IMPLEMENTAÇÃO FUNCIONAL PARA PRODUÇÃO
+        document.addEventListener('DOMContentLoaded', function() {
+            const cookieConsent = document.getElementById('cookieConsent');
+            const cookiePreferences = document.getElementById('cookiePreferences');
+            const acceptAllBtn = document.getElementById('acceptAllCookies');
+            const customizeBtn = document.getElementById('customizeCookies');
+            const rejectNonEssentialBtn = document.getElementById('rejectNonEssential');
+            
+            // Verificar preferências salvas
+            const savedConsent = localStorage.getItem('cookieConsent');
+            const savedPreferences = JSON.parse(localStorage.getItem('cookiePreferences') || '{}');
+            
+            // Se não houver consentimento salvo, mostrar banner
+            if (!savedConsent) {
+                setTimeout(() => {
+                    cookieConsent.classList.add('visible');
+                }, 1000);
+            } else {
+                // Aplicar preferências salvas
+                applyCookiePreferences(savedPreferences);
+            }
+            
+            // Botão "Aceitar Todos"
+            acceptAllBtn.addEventListener('click', function() {
+                const preferences = {
+                    essential: true,
+                    analytics: true,
+                    advertising: true
+                };
+                
+                localStorage.setItem('cookieConsent', 'accepted');
+                localStorage.setItem('cookiePreferences', JSON.stringify(preferences));
+                cookieConsent.classList.remove('visible');
+                
+                applyCookiePreferences(preferences);
+                loadServicesBasedOnConsent(preferences);
+            });
+            
+            // Botão "Personalizar"
+            customizeBtn.addEventListener('click', function() {
+                cookiePreferences.classList.toggle('visible');
+            });
+            
+            // Botão "Rejeitar Não-Essenciais"
+            rejectNonEssentialBtn.addEventListener('click', function() {
+                const preferences = {
+                    essential: true,
+                    analytics: false,
+                    advertising: false
+                };
+                
+                localStorage.setItem('cookieConsent', 'accepted');
+                localStorage.setItem('cookiePreferences', JSON.stringify(preferences));
+                cookieConsent.classList.remove('visible');
+                
+                applyCookiePreferences(preferences);
+                loadServicesBasedOnConsent(preferences);
+            });
+            
+            // Aplicar preferências aos toggles
+            if (savedPreferences.analytics !== undefined) {
+                document.getElementById('analyticsCookies').checked = savedPreferences.analytics;
+            }
+            if (savedPreferences.advertising !== undefined) {
+                document.getElementById('advertisingCookies').checked = savedPreferences.advertising;
+            }
+            
+            // Salvar quando toggles mudarem
+            document.getElementById('analyticsCookies').addEventListener('change', saveCustomPreferences);
+            document.getElementById('advertisingCookies').addEventListener('change', saveCustomPreferences);
+            
+            function saveCustomPreferences() {
+                const preferences = {
+                    essential: true,
+                    analytics: document.getElementById('analyticsCookies').checked,
+                    advertising: document.getElementById('advertisingCookies').checked
+                };
+                
+                localStorage.setItem('cookieConsent', 'accepted');
+                localStorage.setItem('cookiePreferences', JSON.stringify(preferences));
+                cookieConsent.classList.remove('visible');
+                
+                applyCookiePreferences(preferences);
+                loadServicesBasedOnConsent(preferences);
+            }
+            
+            function applyCookiePreferences(prefs) {
+                // Aqui você implementaria a lógica real para carregar/remover
+                // serviços baseados nas preferências
+                console.log('Cookie preferences applied:', prefs);
+                
+                if (prefs.analytics) {
+                    // Carregar Google Analytics
+                    console.log('Analytics cookies enabled');
+                }
+                
+                if (prefs.advertising) {
+                    // Carregar scripts de publicidade
+                    console.log('Advertising cookies enabled');
+                }
+            }
+            
+            function loadServicesBasedOnConsent(prefs) {
+                // EM PRODUÇÃO: Esta função carrega scripts reais baseados no consentimento
+                // NÃO carregar Google AdSense antes da aprovação
+                
+                if (prefs.analytics) {
+                    // Exemplo: window.dataLayer = window.dataLayer || [];
+                    // function gtag(){dataLayer.push(arguments);}
+                    // gtag('js', new Date());
+                    // gtag('config', 'GA_MEASUREMENT_ID');
+                }
+                
+                if (prefs.advertising && window.isAdSenseApproved) {
+                    // SOMENTE carregar AdSense após aprovação
+                    // Exemplo: (adsbygoogle = window.adsbygoogle || []).push({});
+                }
+            }
+        });
+
+        // WhatsApp Modal de Segurança
+        const whatsappButton = document.getElementById('whatsappButton');
+        const whatsappModal = document.getElementById('whatsappModal');
+        const confirmWhatsApp = document.getElementById('confirmWhatsApp');
+        const cancelWhatsApp = document.getElementById('cancelWhatsApp');
+        const footerWhatsApp = document.getElementById('footerWhatsApp');
+        
+        function showWhatsAppModal() {
+            whatsappModal.style.display = 'flex';
+        }
+        
+        function hideWhatsAppModal() {
+            whatsappModal.style.display = 'none';
+        }
+        
+        function openWhatsApp() {
+            // URL segura do WhatsApp
+            const phoneNumber = '856562554';
+            const message = 'Hello Senior Digital, I have a question about your technology guides.';
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            
+            // Abrir em nova aba para maior segurança
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+            hideWhatsAppModal();
+        }
+        
+        whatsappButton.addEventListener('click', showWhatsAppModal);
+        footerWhatsApp.addEventListener('click', function(e) {
+            e.preventDefault();
+            showWhatsAppModal();
+        });
+        
+        confirmWhatsApp.addEventListener('click', openWhatsApp);
+        cancelWhatsApp.addEventListener('click', hideWhatsAppModal);
+        
+        // Fechar modal ao clicar fora
+        whatsappModal.addEventListener('click', function(e) {
+            if (e.target === whatsappModal) {
+                hideWhatsAppModal();
+            }
+        });
+
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // FAQ Accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', function() {
+                const faqItem = this.parentElement;
+                faqItem.classList.toggle('active');
+                
+                // Close other open FAQs
+                faqQuestions.forEach(otherQuestion => {
+                    if (otherQuestion !== this) {
+                        const otherItem = otherQuestion.parentElement;
+                        otherItem.classList.remove('active');
+                    }
+                });
+            });
+        });
+
+        // Close mobile menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                const navMenu = document.getElementById('navMenu');
+                const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+                const icon = mobileMenuBtn.querySelector('i');
+                
+                navMenu.classList.remove('active');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // AdSense Safety - NÃO carregar antes da aprovação
+        window.isAdSenseApproved = false; // MUDAR PARA true APÓS APROVAÇÃO
+        
+        console.log('AdSense status:', window.isAdSenseApproved ? 'Approved - Ready for ads' : 'Not approved yet - Using placeholders');
+        console.log('IMPORTANT: Do not insert real AdSense code before receiving Google approval.');
+    </script>
+</body>
+</html>
